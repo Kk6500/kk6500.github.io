@@ -2,12 +2,12 @@ subject: Technical Skills
 listing-order: 3
 icon: "/assets/img/clipboard-list.svg"
 contents:
+  - title: "Testing & Automation"
+    description:
+      - "Playwright, Pytest, REST API Testing, CI/CD (GitHub Actions), End-to-End & Regression Testing"
   - title: "Languages & Databases"
     description:
       - "Python, C#, TypeScript, JavaScript, SQL, PostgreSQL, MySQL"
-  - title: "Frameworks & DevOps"
+  - title: "Frameworks & Infrastructure"
     description:
-      - "Node.js, React, Docker, Git, Linux CLI"
-  - title: "Cybersecurity"
-    description:
-      - "TCP/IP, Firewalls, Ethical Hacking, System Hardening"
+      - "FastAPI, Node.js, React, Docker, Git, Linux CLI"
