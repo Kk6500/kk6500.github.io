@@ -2,17 +2,17 @@ subject: Projects
 listing-order: 2
 icon: "/assets/img/clipboard-list.svg"
 contents:
-  - title: "Threat Intelligence SOAR Engine"
-    description:
-      - "Architected a decoupled Security Orchestration, Automation, and Response (SOAR) dashboard utilizing a Vue.js frontend with PrimeVue components and a Python/FastAPI backend."
-      - "Engineered a resilient threat intelligence parser to extract Indicators of Compromise (IOCs) from malformed .eml files, utilizing aggressive string sanitization to prevent backend crashes."
-      - "Integrated a custom REST API to handle asynchronous file uploads and data communication between the client interface and the backend processing engine."
-    date: "2026"
   - title: "Automated Price Validation & QA Test Suite"
     description:
       - "Engineered an automated end-to-end data validation and scraping pipeline in Python using Playwright and async httpx to compare live storefront pricing against historical-low API baselines."
       - "Built a modular Pytest suite enforcing strict Decimal precision, schema integrity, and edge-case assertions across multi-vendor retail data."
       - "Integrated automated regression test execution into GitHub Actions CI to verify scraper stability and data accuracy on every commit."
+    date: "2026"
+  - title: "Threat Intelligence SOAR Engine"
+    description:
+      - "Architected a decoupled Security Orchestration, Automation, and Response (SOAR) dashboard utilizing a Vue.js frontend with PrimeVue components and a Python/FastAPI backend."
+      - "Engineered a resilient threat intelligence parser to extract Indicators of Compromise (IOCs) from malformed .eml files, utilizing aggressive string sanitization to prevent backend crashes."
+      - "Integrated a custom REST API to handle asynchronous file uploads and data communication between the client interface and the backend processing engine."
     date: "2026"
   - title: "Containerized Full-Stack Web Application"
     description:
