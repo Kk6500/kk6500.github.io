@@ -2,13 +2,14 @@ subject: Experience
 listing-order: 1
 icon: "/assets/img/clipboard-list.svg"
 contents:
-  - title: "Tier 3 Support, Take2IT"
+  - title: " Tier 3 Support & Automation Specialist"
     description:
-      - "Provide Tier 3 technical support and troubleshooting for Veterans Benefits Management System (VBMS) applications."
-      - "Help resolve complex network and system issues to ensure reliability for VA enterprise environments."
+      - "Automated Tier 4 ticket processing via Python and Playwright, eliminating repetitive UI steps and cutting per-ticket execution time by over 80%."
+      - "Built Python Playwright scripts and Jira REST API integrations for aged-ticket handling and queue routing, cutting per-ticket processing time by ~60% while handling complex DOM interactions and issue-link validation."
+      - "Perform Tier 3 technical troubleshooting, root-cause analysis, and defect reproduction for Veterans Benefits Management System (VBMS) applications in enterprise VA environments."
     date: "Jul. 2026 - Present"
-  - title: "Tutor, University of the Cumberlands"
+  - title: "IT & Computer Science Tutor, University of the Cumberlands"
     description:
-      - "Provided one-on-one tutoring in IT and Computer Science classes: Object-Oriented Programming, Databases, etc."
-      - "Simplified complex technical concepts, improving student performance."
+      - "Provided one-on-one instruction in Object-Oriented Programming, Databases, and core Computer Science coursework."
+      - "Guided students through debugging code, structuring relational queries, and breaking down technical concepts."
     date: "Feb. 2025 - May 2026"
